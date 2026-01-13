@@ -1,0 +1,13 @@
+{
+  "name": "mergim-daki-app",
+  "version": "1.0.0",
+  "description": "Aplikacion i thjeshtë i Mergim Dakit në Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
